@@ -6,6 +6,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Alice Companion</title>
         <item>
+            <title>1.1.3</title>
+            <pubDate>Wed, 23 Dec 2026 15:18:26 +0300</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Исправлено
+
+- **Курсор в поле ввода.** Теперь он появляется в боковой панели, даже если нажать у самого левого края поля.
+
+[Курсор в поле ввода]: lucide:text-cursor-input
+[AliceMate]: version:1.1.3
+]]></description>
+            <enclosure url="https://github.com/makeaiwork/alice-companion-releases/releases/download/v1.1.3/AliceMate-1.1.3.dmg" length="12635925" type="application/octet-stream" sparkle:edSignature="YHe7+7f/YHg/VAdetRroYNHv9T3IIpi8zDNKuWlmjS8ghffkNYV5rVMNLPdR38ILPnKbuu3/0SbdNCn6Ac2oBg=="/>
+        </item>
+        <item>
             <title>1.1.2</title>
             <pubDate>Fri, 27 Nov 2026 01:03:57 +0300</pubDate>
             <sparkle:version>11</sparkle:version>
@@ -159,6 +174,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: ugbNl2tjqqOHCSDqF92mbdHNRdaX4johqcB1XPvffFHtGs4lsnFXDyMz3gtfuC3Mpde56hOrYVRUnihCz2VMBg==
-length: 13532
+edSignature: EVDNT33+TduNdUDQr4YmZsFMTClIEQI4Sif7PuO8zWw9QNTU8ntH6DhWvLj7vpUdLtjRO0Qpre8dYd2NKLoCDw==
+length: 14542
 -->
